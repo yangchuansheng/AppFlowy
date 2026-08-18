@@ -49,6 +49,7 @@ AppFlowy is the AI workspace where you achieve more without losing control of yo
     - [Play Store](https://play.google.com/store/apps/details?id=io.appflowy.appflowy): Android 10 or above; ARMv7 is
       not supported
 - [Self-hosting AppFlowy](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production)
+- [Deploy AppFlowy on Sealos](https://sealos.io/products/app-store/appflowy)
 - [Source](https://docs.appflowy.io/docs/documentation/appflowy/from-source)
 
 ## Built With
